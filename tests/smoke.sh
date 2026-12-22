@@ -4,7 +4,7 @@ bin=./miao
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT HUP INT TERM
 "$bin" --version >"$tmp/version"
-grep -q '0.2.0' "$tmp/version"
+grep -q '0.3.0' "$tmp/version"
 "$bin" check examples/hello.miao
 "$bin" run examples/hello.miao >"$tmp/hello"
 grep -q '猫猫批准了这个答案' "$tmp/hello"
