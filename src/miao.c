@@ -1,4 +1,4 @@
-/* miao-code — MIT, 纯整活. UTF-8 C11 tree-walk interpreter. */
+/* miao-code — MITNC-1.0, 纯整活. UTF-8 C11 tree-walk interpreter. */
 #define _XOPEN_SOURCE 700
 #define _POSIX_C_SOURCE 200809L
 #include <ctype.h>

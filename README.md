@@ -42,4 +42,4 @@ miao-code 不是把同一个“喵”重复很多遍的编码谜题，而是一�
 
 ## 许可
 
-MIT License，见 [LICENSE](LICENSE)。
+本项目的原创内容采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 许可。第 2 条明确排除 Anthropic, PBC、其关联方及该条列明的其他主体。
