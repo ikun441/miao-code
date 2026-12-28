@@ -4,6 +4,23 @@
 
 吕布、刀哥、老六、老吴、耄耋进入类型系统；哈基米定义函数，围观选择分支，哈气和巡逻循环，看看/对暗号匹配模式，猫咖创建类，猫籍定义枚举，串门导入模块。完整规范和已知边界见 [SPEC.md](SPEC.md)，梗词与来源入口见 [MEMES.md](MEMES.md)。
 
+<!-- project-film:start -->
+
+## 90 秒项目短片
+
+<a href=".github/media/promo.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/media/poster.png">
+    <img src=".github/media/preview.gif" alt="miao-code · 90 秒项目短片" width="960">
+  </picture>
+</a>
+
+[观看完整短片](.github/media/promo.mp4) · [静态封面](.github/media/poster.png) · [中文字幕](.github/media/captions.vtt) · [可编辑源码](.github/media/promo-source.zip)
+
+90 秒 · 1080p · 原创配乐。功能动效采用已标注的示例数据，具体能力与限制以本文档为准。
+
+<!-- project-film:end -->
+
 ## 快速开始
 
 需要支持 C11 的编译器和 Make：
